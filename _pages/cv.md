@@ -91,7 +91,7 @@ Jun 2023 - Sep 2023
 
 - Developed a real-time computer vision system using IoT sensor and camera data
   to automate manufacturing inspection workflows.
-- Achieved 98.7% accuracy in bend-angle detection using CNN-based inference for
+- Achieved 99.7% accuracy in bend-angle detection using CNN-based inference for
   industrial quality monitoring.
 
 ## Skills
