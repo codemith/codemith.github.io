@@ -92,7 +92,7 @@ NVIDIA.
 
 ### Research Assistant - Clemson University
 
-Oct 2025 - May 2026
+Oct 2025 - Present
 
 - Optimized the ACTOPO data structure on 17.4M-vertex meshes by resolving memory
   bottlenecks, reducing cache misses by 99% and improving computation speed by
